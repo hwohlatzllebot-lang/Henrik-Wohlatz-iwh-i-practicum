@@ -1,0 +1,14 @@
+doctype html
+html 
+     head 
+         title= `${title}`
+         meta(name="viewport" content="width=device-width, initial-scale=1")
+         link(rel="stylesheet", href="/css/style.css")
+     body    
+         h1 neue Pflanzen 
+         a(href="/") Zurück zur Homepage
+         form(action="/update-cobj" method="POST")
+            input(type="text" name="name" placeholder="Name")
+            input(type="text" name="alter" placeholder="Alter")
+            input(type="text" name="pflanzengruppe" placeholder="Pflanzengruppe")
+            button(type="submit") Hinzufügen
